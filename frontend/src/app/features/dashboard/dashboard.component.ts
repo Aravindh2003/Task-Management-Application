@@ -218,7 +218,7 @@ import { Observable } from 'rxjs';
       margin-top: 4px;
     }
 
-    // Progress Section
+    /* Progress Section */
     .progress-section {
       margin-bottom: 32px;
       animation: fadeInUp 0.5s ease 0.3s forwards;
