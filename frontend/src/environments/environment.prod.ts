@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  apiBaseUrl: '/api/v1',
+  apiBaseUrl: 'https://task-manager-api-a1ye.onrender.com/api/v1',
   appName: 'Task Manager',
   requestTimeout: 30000
 };
